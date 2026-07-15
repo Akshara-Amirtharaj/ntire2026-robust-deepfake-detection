@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+.env
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+
+# Output
+outputs/
+predictions/
+
+# OS
+.DS_Store
+Thumbs.db
